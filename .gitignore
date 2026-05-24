@@ -1,0 +1,45 @@
+# ==========================================
+# CREDENCIALES Y VARIABLES DE ENTORNO
+# ==========================================
+.env
+.env.*
+
+# ==========================================
+# DATOS Y CACHÉ DEL PROYECTO
+# ==========================================
+data/raw/*
+data/processed/*
+data/cache/*
+Data_/*
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/cache/.gitkeep
+
+unique_dois*.json
+checkpoint_*.json
+
+# ==========================================
+# LOGS DE EJECUCIÓN
+# ==========================================
+logs/*.log
+*.log
+
+# ==========================================
+# ARCHIVOS GENERADOS POR PYTHON Y JUPYTER
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# ==========================================
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# ==========================================
+.DS_Store
+Thumbs.db
